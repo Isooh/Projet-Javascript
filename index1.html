@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      // Affiche un message de bienvenue avec alert().
+      alert("Bienvenue sur notre premier cours de Javascript");
+
+      //  Demande à l’utilisateur son prénom avec prompt().  Affiche dans la console : "Bienvenue [prénom]"
+      var prenom = prompt("Quel est votre prénom ?");
+      console.log("Bienvenue " + prenom);
+
+      // Demande une confirmation : "Veux-tu continuer ?" avec confirm(). Si la réponse est OK, affiche "Super, continuons !". Sinon, affiche "D’accord, à bientôt !"
+      var confirmation = confirm("Veux-tu continuer ?");
+      if (confirmation) {
+        console.log("Super, continuons !");
+      } else {
+        alert("D’accord, à bientôt !");
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

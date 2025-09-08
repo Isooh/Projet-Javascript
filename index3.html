@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //  Demande deux nombres à l’utilisateur. Utilise if pour afficher lequel est le plus grand. S’ils sont égaux, affiche "Les deux nombres sont identiques.".
+      var x = parseInt(prompt("Saisir un nombre :"));
+      var y = parseInt(prompt("Saisir un autre nombre :"));
+      if (x > y) {
+        console.log("Le nombre " + x + " est plus grand que " + y);
+      } else if (x < y) {
+        console.log("Le nombre " + y + " est plus grand que " + x);
+      } else {
+        console.log("Les deux nombres sont identiques.");
+      }
+    </script>
+  </body>
+</html>
