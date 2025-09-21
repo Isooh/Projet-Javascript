@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Demande une note entre 0 et 20. Affiche :  "Excellent" si la note ≥ 16 "Bien" si la note ≥ 12. "Passable" si la note ≥ 10. "Échec" sinon.
+        let note = parseFloat(prompt("Entrez une note entre 0 et 20 :"));
+        if (note >= 16 && note <= 20) {
+            console.log("Excellent");
+        } else if (note >= 12 && note < 16) {
+            console.log("Bien");
+        } else if (note >= 10 && note < 12) {
+            console.log("Passable");
+        } else if (note >= 0 && note < 10) {
+            console.log("Échec");
+        } else {
+            console.log("Note invalide. Veuillez entrer une note entre 0 et 20.");
+        }
+        
+</script>
+</body>
+</html>
